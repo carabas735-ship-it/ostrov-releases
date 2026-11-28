@@ -2,7 +2,7 @@
 
 Прилив — компактный виджет у верхнего края экрана Windows. Пока играет музыка, он показывает трек, обложку и текст с караоке, если для песни доступны таймкоды. Наведи курсор на виджет, чтобы открыть плеер и переключаться между страницами.
 
-[Скачать установщик Прилива](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.1/Priliv-Setup-1.0.1.exe) · [Все версии и список изменений](https://github.com/carabas735-ship-it/ostrov-releases/releases)
+[Скачать установщик Прилива](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.2/Priliv-Setup-1.0.2.exe) · [Все версии и список изменений](https://github.com/carabas735-ship-it/ostrov-releases/releases)
 
 ## Что умеет
 
@@ -15,7 +15,7 @@
 
 ### Через установщик
 
-1. [Скачай установщик Прилива](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.1/Priliv-Setup-1.0.1.exe), запусти `Priliv-Setup-1.0.1.exe` и нажми «Установить». Права администратора не нужны. Если открыта прежняя копия Прилива, сначала закрой её через трей.
+1. [Скачай установщик Прилива](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.2/Priliv-Setup-1.0.2.exe), запусти `Priliv-Setup-1.0.2.exe` и нажми «Установить». Права администратора не нужны. Если открыта прежняя копия Прилива, сначала закрой её через трей.
 2. Установщик запустит Прилив и откроет `chrome://extensions`. Чтобы включить уведомления о загрузках, один раз включи «Режим разработчика» и нажми «Копировать путь» в установщике.
 3. В Chrome нажми «Загрузить распакованное расширение». Вставь скопированный путь в адресную строку окна выбора и выбери папку `ChromeExtension`. Затем можешь закрыть установщик.
 
@@ -30,7 +30,7 @@
 
 ## Загрузки Chrome
 
-[Скачать Priliv-Chrome.zip](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.1/Priliv-Chrome.zip)
+[Скачать Priliv-Chrome.zip](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.2/Priliv-Chrome.zip)
 
 1. Распакуй архив целиком в постоянную папку и запусти `Connect-Chrome.exe` из этой папки. Он подключит расширение к Приливу для текущего пользователя Windows. Права администратора не нужны.
 2. В Google Chrome открой `chrome://extensions`, включи «Режим разработчика», нажми «Загрузить распакованное расширение» и выбери папку `ChromeExtension` из распакованного комплекта.
