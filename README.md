@@ -22,7 +22,7 @@
 
 ## Загрузки Chrome
 
-[Скачать Priliv-Chrome.zip](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.0/Priliv-Chrome.zip)
+[Скачать Priliv-Chrome.zip](https://github.com/carabas735-ship-it/ostrov-releases/releases/download/v1.0.1/Priliv-Chrome.zip)
 
 1. Распакуй архив целиком в постоянную папку и запусти `Connect-Chrome.exe` из этой папки. Он подключит расширение к Приливу для текущего пользователя Windows. Права администратора не нужны.
 2. В Google Chrome открой `chrome://extensions`, включи «Режим разработчика», нажми «Загрузить распакованное расширение» и выбери папку `ChromeExtension` из распакованного комплекта.
