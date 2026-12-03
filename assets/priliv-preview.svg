@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="392" viewBox="0 0 1120 392" role="img" aria-labelledby="title description">
+<title id="title">Прилив: три режима виджета</title>
+<desc id="description">Схематичные панели музыкального плеера, загрузки Chrome и показателей компьютера.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111b39"/><stop offset=".53" stop-color="#10142a"/><stop offset="1" stop-color="#201739"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#5059b4" stop-opacity=".55"/><stop offset="1" stop-color="#5059b4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cover" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#75e1e3"/><stop offset="1" stop-color="#7770e0"/></linearGradient>
+ <linearGradient id="bar"><stop stop-color="#6fe2d9"/><stop offset="1" stop-color="#9e87fc"/></linearGradient>
+ <clipPath id="frame"><rect x="1" y="1" width="1118" height="390" rx="27"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1120" height="392" fill="url(#bg)"/>
+ <ellipse cx="280" cy="70" rx="410" ry="260" fill="url(#glow)"/>
+ <ellipse cx="1000" cy="340" rx="455" ry="260" fill="url(#glow)" opacity=".55"/>
+ <g fill="none" stroke="#bac0ff" stroke-opacity=".11">
+  <path d="M-38 185C132 47 256 186 451 122S812 24 1164 161"/>
+  <path d="M-38 199C132 61 256 200 451 136S812 38 1164 175"/>
+  <path d="M-38 213C132 75 256 214 451 150S812 52 1164 189"/>
+  <path d="M-38 227C132 89 256 228 451 164S812 66 1164 203"/>
+ </g>
+</g>
+<rect x="1" y="1" width="1118" height="390" rx="27" fill="none" stroke="#6472a2" stroke-opacity=".63"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+ <text x="51" y="62" fill="#9edadd" font-size="17" font-weight="700" letter-spacing="3">ПРИЛИВ</text>
+ <text x="51" y="109" fill="#f3f4ff" font-size="34" font-weight="700">Три режима. Одна полоска.</text>
+ <rect x="941" y="42" width="127" height="33" rx="16.5" fill="#151c36" stroke="#58648d"/>
+ <text x="1004.5" y="64" text-anchor="middle" fill="#dae3ff" font-size="14" font-weight="600">WINDOWS</text>
+ <g>
+  <rect x="51" y="151" width="326" height="155" rx="20" fill="#101424" stroke="#596394"/>
+  <rect x="71" y="174" width="67" height="67" rx="12" fill="url(#cover)"/>
+  <path d="M77 218q13-31 28-8t26-16m-54 34q13-26 28-7t26-13" fill="none" stroke="#17294e" stroke-width="3.5" stroke-linecap="round" opacity=".75"/>
+  <text x="154" y="193" fill="#f5f7ff" font-size="21" font-weight="700">Ночная волна</text>
+  <text x="155" y="222" fill="#b3bfdf" font-size="16">Строка в такт музыке</text>
+  <rect x="71" y="270" width="286" height="4" rx="2" fill="#2c3453"/><rect x="71" y="270" width="138" height="4" rx="2" fill="url(#bar)"/>
+  <text x="51" y="347" fill="#f3f4ff" font-size="19" font-weight="700">01  Музыка</text>
+ </g>
+ <g>
+  <rect x="397" y="151" width="326" height="155" rx="20" fill="#101424" stroke="#596394"/>
+  <rect x="417" y="175" width="47" height="47" rx="12" fill="#252c50"/>
+  <path d="M440.5 185v22m-8-8 8 8 8-8m-16 13h16" fill="none" stroke="#a6b4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="479" y="194" fill="#f5f7ff" font-size="20" font-weight="700">project.zip</text>
+  <text x="479" y="219" fill="#b3bfdf" font-size="16">Загрузка Chrome</text>
+  <text x="418" y="253" fill="#aebcdf" font-size="14">4,2 МБ/с</text>
+  <text x="702" y="253" text-anchor="end" fill="#d8dfff" font-size="14" font-weight="700">68%</text>
+  <rect x="417" y="270" width="286" height="4" rx="2" fill="#2c3453"/><rect x="417" y="270" width="194" height="4" rx="2" fill="url(#bar)"/>
+  <text x="397" y="347" fill="#f3f4ff" font-size="19" font-weight="700">02  Загрузки</text>
+ </g>
+ <g>
+  <rect x="743" y="151" width="326" height="155" rx="20" fill="#101424" stroke="#596394"/>
+  <text x="765" y="194" fill="#9eabd2" font-size="16" font-weight="700">ЦП</text>
+  <text x="805" y="194" fill="#f5f7ff" font-size="21" font-weight="700">24%</text>
+  <text x="912" y="194" fill="#9eabd2" font-size="16" font-weight="700">ГП</text>
+  <text x="951" y="194" fill="#f5f7ff" font-size="21" font-weight="700">38%</text>
+  <path d="M764 230h284m-284 23h284m-284 23h284" stroke="#303752" stroke-dasharray="3 5"/>
+  <path d="M765 259h20l14 10 23-23 19 11 16-5 20 9 14-20 17 4 12 12 21-7 25 9 25-21 16 9 15-7h25" fill="none" stroke="url(#bar)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="743" y="347" fill="#f3f4ff" font-size="19" font-weight="700">03  Показатели ПК</text>
+ </g>
+</g>
+</svg>
